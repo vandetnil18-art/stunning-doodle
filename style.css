@@ -1,0 +1,49 @@
+body{
+
+    font-family: Arial;
+
+    background-color: #111;
+
+    color: white;
+
+    text-align: center;
+
+}
+
+
+button{
+
+    padding: 12px 24px;
+
+    font-size: 18px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: cyan;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+button:hover{
+
+    background-color: yellow;
+
+    transform: scale(1.05);
+
+}
+
+img {
+    width: 20%;
+}
+#error {
+    color: red;
+}
+span {
+    text-decoration:underline 2px solid yellow;
+    font-size: 32px;
+}
